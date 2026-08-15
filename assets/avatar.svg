@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="100%" height="100%">
+  <defs>
+    <linearGradient id="avatar-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e1b4b"/>
+      <stop offset="50%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#020617"/>
+    </linearGradient>
+    <linearGradient id="neon-stroke" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6366f1"/>
+      <stop offset="50%" stop-color="#ec4899"/>
+      <stop offset="100%" stop-color="#06b6d4"/>
+    </linearGradient>
+    <linearGradient id="skin" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffedd5"/>
+      <stop offset="100%" stop-color="#fed7aa"/>
+    </linearGradient>
+    <linearGradient id="hair" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e293b"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="hoodie" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4f46e5"/>
+      <stop offset="100%" stop-color="#312e81"/>
+    </linearGradient>
+    <filter id="avatar-glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="6" result="blur"/>
+      <feComposite in="SourceGraphic" in2="blur" operator="over"/>
+    </filter>
+  </defs>
+
+  <!-- Background Circle with Neon Border -->
+  <circle cx="120" cy="120" r="114" fill="url(#avatar-bg)"/>
+  <circle cx="120" cy="120" r="112" fill="none" stroke="url(#neon-stroke)" stroke-width="3" filter="url(#avatar-glow)" opacity="0.85"/>
+
+  <!-- Subtle Geometric Grid / Accents -->
+  <circle cx="120" cy="120" r="95" fill="none" stroke="#6366f1" stroke-width="1" stroke-dasharray="4 8" opacity="0.3"/>
+  <circle cx="120" cy="120" r="75" fill="none" stroke="#06b6d4" stroke-width="1" stroke-dasharray="2 6" opacity="0.25"/>
+
+  <!-- Character Group -->
+  <g transform="translate(0, 10)">
+    <!-- Hoodie / Shoulders -->
+    <path d="M 45 200 C 45 155, 80 145, 120 145 C 160 145, 195 155, 195 200 Z" fill="url(#hoodie)"/>
+    <path d="M 95 145 L 120 175 L 145 145 Z" fill="#4338ca" opacity="0.7"/>
+    <line x1="120" y1="175" x2="120" y2="200" stroke="#818cf8" stroke-width="2" stroke-dasharray="3 3"/>
+
+    <!-- Neck -->
+    <rect x="106" y="125" width="28" height="24" rx="6" fill="#fed7aa"/>
+
+    <!-- Head -->
+    <ellipse cx="120" cy="98" rx="36" ry="42" fill="url(#skin)"/>
+
+    <!-- Hair -->
+    <path d="M 82 92 C 82 58, 100 44, 120 44 C 145 44, 158 58, 158 92 C 158 92, 150 72, 120 72 C 92 72, 82 92, 82 92 Z" fill="url(#hair)"/>
+    <path d="M 80 85 C 85 60, 105 48, 135 48 C 155 48, 160 62, 160 80 C 150 68, 135 62, 115 62 C 96 62, 86 78, 80 85 Z" fill="#0f172a"/>
+
+    <!-- Smart Glasses / Cyber HUD -->
+    <rect x="94" y="92" width="22" height="15" rx="4" fill="none" stroke="#06b6d4" stroke-width="2.5" filter="url(#avatar-glow)"/>
+    <rect x="124" y="92" width="22" height="15" rx="4" fill="none" stroke="#06b6d4" stroke-width="2.5" filter="url(#avatar-glow)"/>
+    <line x1="116" y1="99" x2="124" y2="99" stroke="#06b6d4" stroke-width="2"/>
+    <circle cx="105" cy="99.5" r="2.5" fill="#38bdf8"/>
+    <circle cx="135" cy="99.5" r="2.5" fill="#38bdf8"/>
+
+    <!-- Smile -->
+    <path d="M 112 120 Q 120 126 128 120" fill="none" stroke="#ea580c" stroke-width="2" stroke-linecap="round"/>
+  </g>
+
+  <!-- Glowing Tech Floating Badges -->
+  <g transform="translate(180, 45)">
+    <circle cx="12" cy="12" r="16" fill="#0f172a" stroke="#6366f1" stroke-width="1.5"/>
+    <text x="12" y="16" font-family="monospace" font-size="12" font-weight="bold" fill="#818cf8" text-anchor="middle">&lt;/&gt;</text>
+  </g>
+  <g transform="translate(30, 150)">
+    <circle cx="10" cy="10" r="14" fill="#0f172a" stroke="#10b981" stroke-width="1.5"/>
+    <text x="10" y="14" font-family="monospace" font-size="11" font-weight="bold" fill="#34d399" text-anchor="middle">⚡</text>
+  </g>
+</svg>
