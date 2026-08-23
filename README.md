@@ -1,6 +1,10 @@
 # 📊 Rusiru Randika - Data Analytics & Automation Portfolio
 
+<<<<<<< HEAD
 A modern, highly responsive, interactive developer and data analytics portfolio showcasing workforce management modeling, process automation, business intelligence reporting frameworks, and an integrated AI assistant.
+=======
+A modern, highly responsive, interactive developer and data analytics portfolio showcasing workforce management modeling, process automation, and business intelligence reporting frameworks.
+>>>>>>> 39f32eb (feat: initial commit for Rusiru Randika portfolio website)
 
 ![Rusiru Randika Preview](assets/profile.png)
 
@@ -8,7 +12,10 @@ A modern, highly responsive, interactive developer and data analytics portfolio 
 
 ## 🌟 Highlights & Features
 
+<<<<<<< HEAD
 - 🤖 **Interactive AI Assistant Chatbot**: Floating chatbot in the bottom right corner capable of answering questions about Rusiru's services, experience at Dialog Business Services, top automation projects, technical skill stack, academic credentials, and direct contact details.
+=======
+>>>>>>> 39f32eb (feat: initial commit for Rusiru Randika portfolio website)
 - 🌓 **Dark & Light Mode Themes**: System preference detection, instant theme toggling with smooth transitions, and persistent storage in `localStorage`.
 - 🌌 **Interactive Constellation Canvas**: Real-time particle network with mouse gravity repulsion and responsive density scaling.
 - 💻 **Interactive Analytics CLI Terminal**: Terminal emulator tailored for analytics and automation commands (`help`, `about`, `skills`, `projects`, `certs`, `contact`, `hire`, `clear`).
@@ -26,10 +33,16 @@ First Project/
 ├── index.html              # Main HTML5 semantic structure & SEO metadata
 ├── README.md               # Documentation & overview
 ├── css/
+<<<<<<< HEAD
 │   └── style.css           # Design system tokens, glassmorphism, chatbot, responsive styles
 ├── js/
 │   ├── main.js             # Typing effects, scroll spy, counter roll-up, 3D card tilt
 │   ├── chatbot.js          # Interactive AI assistant knowledge engine & chat UI
+=======
+│   └── style.css           # Design system tokens, glassmorphism, responsive styles
+├── js/
+│   ├── main.js             # Typing effects, scroll spy, counter roll-up, 3D card tilt
+>>>>>>> 39f32eb (feat: initial commit for Rusiru Randika portfolio website)
 │   ├── theme.js            # Dark/light theme switcher
 │   ├── sound.js            # Web Audio API tactile sound synthesizer
 │   ├── particles.js        # Constellation canvas particles animation
