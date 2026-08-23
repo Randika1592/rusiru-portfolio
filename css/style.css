@@ -10,11 +10,7 @@
   --bg-primary: #070913;
   --bg-secondary: #0f1322;
   --bg-tertiary: #171d33;
-<<<<<<< HEAD
   --bg-elevated: rgba(23, 29, 51, 0.85);
-=======
-  --bg-elevated: rgba(23, 29, 51, 0.75);
->>>>>>> 39f32eb (feat: initial commit for Rusiru Randika portfolio website)
 
   --text-primary: #f8fafc;
   --text-secondary: #94a3b8;
@@ -43,21 +39,13 @@
 
   /* Glassmorphism Tokens */
   --glass-bg: rgba(15, 19, 34, 0.75);
-<<<<<<< HEAD
   --glass-bg-hover: rgba(23, 29, 51, 0.88);
-=======
-  --glass-bg-hover: rgba(23, 29, 51, 0.85);
->>>>>>> 39f32eb (feat: initial commit for Rusiru Randika portfolio website)
   --glass-border: rgba(255, 255, 255, 0.08);
   --glass-border-hover: rgba(99, 102, 241, 0.4);
   --glass-shadow: 0 12px 35px -10px rgba(0, 0, 0, 0.5);
   --glass-blur: blur(16px);
 
-<<<<<<< HEAD
   /* Sizing & Radius */
-=======
-  /* Spacing & Sizing */
->>>>>>> 39f32eb (feat: initial commit for Rusiru Randika portfolio website)
   --container-max: 1200px;
   --nav-height: 80px;
   --radius-sm: 8px;
@@ -82,24 +70,15 @@
   --bg-primary: #f8fafc;
   --bg-secondary: #f1f5f9;
   --bg-tertiary: #e2e8f0;
-<<<<<<< HEAD
   --bg-elevated: rgba(255, 255, 255, 0.9);
-=======
-  --bg-elevated: rgba(255, 255, 255, 0.85);
->>>>>>> 39f32eb (feat: initial commit for Rusiru Randika portfolio website)
 
   --text-primary: #0f172a;
   --text-secondary: #475569;
   --text-muted: #94a3b8;
   --text-inverse: #ffffff;
 
-<<<<<<< HEAD
   --glass-bg: rgba(255, 255, 255, 0.8);
   --glass-bg-hover: rgba(255, 255, 255, 0.95);
-=======
-  --glass-bg: rgba(255, 255, 255, 0.75);
-  --glass-bg-hover: rgba(255, 255, 255, 0.92);
->>>>>>> 39f32eb (feat: initial commit for Rusiru Randika portfolio website)
   --glass-border: rgba(15, 23, 42, 0.08);
   --glass-border-hover: rgba(99, 102, 241, 0.4);
   --glass-shadow: 0 10px 30px -10px rgba(99, 102, 241, 0.12);
@@ -307,10 +286,6 @@ section {
   width: 100%;
 }
 
-<<<<<<< HEAD
-=======
-/* Brand Logo */
->>>>>>> 39f32eb (feat: initial commit for Rusiru Randika portfolio website)
 .brand-logo {
   display: flex;
   align-items: center;
@@ -341,10 +316,6 @@ section {
   color: var(--accent-secondary);
 }
 
-<<<<<<< HEAD
-=======
-/* Nav Links Desktop */
->>>>>>> 39f32eb (feat: initial commit for Rusiru Randika portfolio website)
 .nav-links {
   display: flex;
   align-items: center;
@@ -384,10 +355,6 @@ section {
   width: 100%;
 }
 
-<<<<<<< HEAD
-=======
-/* Nav Controls */
->>>>>>> 39f32eb (feat: initial commit for Rusiru Randika portfolio website)
 .nav-controls {
   display: flex;
   align-items: center;
@@ -690,10 +657,6 @@ section {
   border-radius: 50%;
 }
 
-<<<<<<< HEAD
-=======
-/* Floating Tech Chips */
->>>>>>> 39f32eb (feat: initial commit for Rusiru Randika portfolio website)
 .floating-chip {
   position: absolute;
   display: flex;
@@ -713,29 +676,9 @@ section {
   animation: float 4s ease-in-out infinite;
 }
 
-<<<<<<< HEAD
 .floating-chip.top-right { top: -10px; right: -10px; animation-delay: 0s; }
 .floating-chip.bottom-left { bottom: 20px; left: -20px; animation-delay: 1.5s; }
 .floating-chip.bottom-right { bottom: -10px; right: 20px; animation-delay: 2.5s; }
-=======
-.floating-chip.top-right {
-  top: -10px;
-  right: -10px;
-  animation-delay: 0s;
-}
-
-.floating-chip.bottom-left {
-  bottom: 20px;
-  left: -20px;
-  animation-delay: 1.5s;
-}
-
-.floating-chip.bottom-right {
-  bottom: -10px;
-  right: 20px;
-  animation-delay: 2.5s;
-}
->>>>>>> 39f32eb (feat: initial commit for Rusiru Randika portfolio website)
 
 @keyframes float {
   0%, 100% { transform: translateY(0px); }
@@ -826,10 +769,6 @@ section {
   color: var(--text-secondary);
 }
 
-<<<<<<< HEAD
-=======
-/* Time & Location Live Widget */
->>>>>>> 39f32eb (feat: initial commit for Rusiru Randika portfolio website)
 .clock-display {
   display: flex;
   align-items: baseline;
@@ -857,11 +796,7 @@ section {
   color: var(--text-secondary);
 }
 
-<<<<<<< HEAD
 /* Developer Terminal */
-=======
-/* Interactive Developer Terminal Widget */
->>>>>>> 39f32eb (feat: initial commit for Rusiru Randika portfolio website)
 .terminal-window {
   background: #090c15;
   border: 1px solid rgba(255, 255, 255, 0.1);
@@ -916,13 +851,7 @@ section {
   gap: 0.6rem;
 }
 
-<<<<<<< HEAD
 .terminal-output-line { line-height: 1.5; }
-=======
-.terminal-output-line {
-  line-height: 1.5;
-}
->>>>>>> 39f32eb (feat: initial commit for Rusiru Randika portfolio website)
 .terminal-output-line.success { color: #34d399; }
 .terminal-output-line.info { color: #38bdf8; }
 .terminal-output-line.warning { color: #fbbf24; }
@@ -935,15 +864,7 @@ section {
   margin-top: 0.75rem;
 }
 
-<<<<<<< HEAD
 .terminal-prompt { color: var(--accent-emerald); font-weight: 700; }
-=======
-.terminal-prompt {
-  color: var(--accent-emerald);
-  font-weight: 700;
-}
-
->>>>>>> 39f32eb (feat: initial commit for Rusiru Randika portfolio website)
 .terminal-input {
   flex: 1;
   background: transparent;
@@ -1019,13 +940,7 @@ section {
   box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.4);
 }
 
-<<<<<<< HEAD
 .skill-card:hover::before { opacity: 1; }
-=======
-.skill-card:hover::before {
-  opacity: 1;
-}
->>>>>>> 39f32eb (feat: initial commit for Rusiru Randika portfolio website)
 
 .skill-header {
   display: flex;
@@ -1152,13 +1067,7 @@ section {
   transition: transform 0.5s ease;
 }
 
-<<<<<<< HEAD
 .project-card:hover .project-banner-canvas { transform: scale(1.05); }
-=======
-.project-card:hover .project-banner-canvas {
-  transform: scale(1.05);
-}
->>>>>>> 39f32eb (feat: initial commit for Rusiru Randika portfolio website)
 
 .project-category-badge {
   position: absolute;
@@ -1246,13 +1155,7 @@ section {
   margin-bottom: 2.5rem;
 }
 
-<<<<<<< HEAD
 .timeline-item:last-child { margin-bottom: 0; }
-=======
-.timeline-item:last-child {
-  margin-bottom: 0;
-}
->>>>>>> 39f32eb (feat: initial commit for Rusiru Randika portfolio website)
 
 .timeline-dot {
   position: absolute;
@@ -1677,13 +1580,7 @@ section {
   transition: color var(--transition-fast);
 }
 
-<<<<<<< HEAD
 .modal-close-btn:hover { color: var(--accent-rose); }
-=======
-.modal-close-btn:hover {
-  color: var(--accent-rose);
-}
->>>>>>> 39f32eb (feat: initial commit for Rusiru Randika portfolio website)
 
 .modal-body {
   padding: 2rem;
@@ -1738,11 +1635,7 @@ section {
 .toast-container {
   position: fixed;
   bottom: 2rem;
-<<<<<<< HEAD
   left: 2rem;
-=======
-  right: 2rem;
->>>>>>> 39f32eb (feat: initial commit for Rusiru Randika portfolio website)
   display: flex;
   flex-direction: column;
   gap: 0.75rem;
@@ -1776,11 +1669,7 @@ section {
 .toast.toast-success { border-color: var(--accent-emerald); }
 .toast.toast-error { border-color: var(--accent-rose); }
 
-<<<<<<< HEAD
 /* --- BACK TO TOP --- */
-=======
-/* --- BACK TO TOP & QUICK TOOLS --- */
->>>>>>> 39f32eb (feat: initial commit for Rusiru Randika portfolio website)
 .back-to-top {
   position: fixed;
   bottom: 2rem;
@@ -1816,7 +1705,6 @@ section {
   transform: translateY(-3px);
 }
 
-<<<<<<< HEAD
 /* ==========================================================================
    INTERACTIVE AI PORTFOLIO CHATBOT STYLES
    ========================================================================== */
@@ -2229,8 +2117,6 @@ section {
   transform: scale(1.08);
 }
 
-=======
->>>>>>> 39f32eb (feat: initial commit for Rusiru Randika portfolio website)
 /* --- RESPONSIVE MEDIA QUERIES --- */
 @media (max-width: 1024px) {
   .hero-grid {
@@ -2241,26 +2127,14 @@ section {
     margin-left: auto;
     margin-right: auto;
   }
-<<<<<<< HEAD
   .hero-roles, .hero-cta {
-=======
-  .hero-roles {
-    justify-content: center;
-  }
-  .hero-cta {
->>>>>>> 39f32eb (feat: initial commit for Rusiru Randika portfolio website)
     justify-content: center;
   }
   .hero-stats {
     max-width: 480px;
     margin: 0 auto;
   }
-<<<<<<< HEAD
   .bento-col-7, .bento-col-5 {
-=======
-  .bento-col-7,
-  .bento-col-5 {
->>>>>>> 39f32eb (feat: initial commit for Rusiru Randika portfolio website)
     grid-column: span 12;
   }
   .contact-grid {
@@ -2290,7 +2164,6 @@ section {
     right: 1rem;
     bottom: 1rem;
   }
-<<<<<<< HEAD
   .chatbot-wrapper {
     bottom: 1.25rem;
     right: 1.25rem;
@@ -2301,8 +2174,6 @@ section {
     width: calc(100vw - 2.5rem);
     height: 480px;
   }
-=======
->>>>>>> 39f32eb (feat: initial commit for Rusiru Randika portfolio website)
 }
 
 /* --- ACCESSIBILITY / REDUCED MOTION --- */
